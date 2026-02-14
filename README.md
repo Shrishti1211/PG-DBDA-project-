@@ -74,7 +74,7 @@ Key Capabilities:
 - NumPy  
 - Scikit-learn  
 - Natural Language Processing (NLP)  
-- Jupyter Notebook  
+- Google Colab
 
 ---
 
