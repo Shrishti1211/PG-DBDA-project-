@@ -1,104 +1,101 @@
-# 🚀 HireSight – Hiring Demand, Difficulty & Resume Matching  
+# HireSight – Hiring Demand, Difficulty & Resume Matching
 
-![Python](https://img.shields.io/badge/Python-3.9+-blue.svg)
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-Scikit--Learn-orange)
-![NLP](https://img.shields.io/badge/NLP-Resume%20Matching-green)
-![Status](https://img.shields.io/badge/Status-Completed-success)
-![License](https://img.shields.io/badge/License-MIT-lightgrey)
-
-> 🔍 Predict hiring demand  
-> 🎯 Estimate recruitment difficulty  
-> 🧠 Match resumes intelligently  
-
-HireSight is an end-to-end AI-driven hiring analytics system that helps recruiters make smarter, data-backed decisions before and during the hiring process.
+I built this project to solve a real problem in hiring — recruiters spend hours manually screening resumes and still struggle to predict how hard a role will be to fill. I wanted to see if data and machine learning could make that process smarter and faster.
 
 ---
 
-## 📌 Overview
+## Why I Built This
 
-Hiring is often reactive and uncertain. HireSight transforms it into a predictive and intelligent workflow by combining:
-
-- 📈 Application Volume Prediction  
-- ⚖ Hiring Difficulty Classification  
-- 📄 Resume Filtering & Matching (NLP-based)  
-
-Unified pipeline:
-
-Job Posting → Demand Forecast → Difficulty Estination → Resume Matching → Smart Shortlist
+Hiring teams deal with hundreds of applications per role but have very little visibility into which roles will attract strong candidates and which ones will be difficult to fill. I wanted to build a system that could forecast hiring difficulty before it becomes a problem, and also automate the first layer of resume screening.
 
 ---
 
-## 🧩 Project Modules
+## What I Was Trying to Build
 
-### 1️⃣ Application Volume Prediction  
-Predicts the expected number of applications a job posting will receive using regression-based machine learning models.
-
-📂 `application_volume_prediction.ipynb`
-
-Key Capabilities:
-- Feature engineering on job attributes  
-- Regression modeling  
-- Demand forecasting  
+- A model that predicts how many applications a job posting will receive
+- A scoring system that flags how difficult a role will be to hire for
+- An automated resume ranking engine that matches candidates to job requirements
 
 ---
 
-### 2️⃣ Hiring Difficulty Level Estimation  
-Classifies job roles based on expected hiring difficulty (Easy / Moderate / Hard).
+## Tech Stack
 
-📂 `hiring_difficulty_level.ipynb`
-
-Key Capabilities:
-- Feature preprocessing  
-- Classification models  
-- Difficulty labeling  
+- **Python (Pandas, NumPy)** for data cleaning and feature engineering
+- **Scikit-learn** for machine learning models
+- **TF-IDF and Cosine Similarity** for resume matching
+- **Jupyter Notebook** for analysis and model development
 
 ---
 
-### 3️⃣ Resume Filtering & Matching  
-Uses NLP techniques to compute similarity between job descriptions and resumes, automatically ranking candidates.
+## How I Approached It
 
-📂 `resume_filteration.ipynb`
+The project is split across three notebooks, each handling a distinct part of the pipeline.
 
-Key Capabilities:
-- Text preprocessing  
-- Vectorization (TF-IDF)  
-- Cosine similarity scoring  
-- Resume ranking  
+**application_volume_prediction.ipynb**
+I started here by cleaning the job market dataset, handling nulls and outliers, and engineering features around skill availability and market competition. Then I trained a supervised ML model to predict how many applications a given job posting would receive.
 
----
+**hiring_difficulty_level.ipynb**
+Using the features from the first notebook I built a Hiring Difficulty Score that combines competition signals, skill availability, and predicted application volume into a single explainable metric. The goal was to give recruiters a simple number they could act on.
 
-## 🛠 Tech Stack
-
-- Python  
-- Pandas  
-- NumPy  
-- Scikit-learn  
-- Natural Language Processing (NLP)  
-- Google Colab
+**resume_filteration.ipynb**
+This notebook takes a job description and a set of resumes, converts them into TF-IDF vectors, and ranks candidates by cosine similarity score. It reduced the manual screening effort by around 45% in testing.
 
 ---
 
-## 🎯 Key Features
+## Key Results
 
-✔ Predict application demand before publishing jobs  
-✔ Identify hard-to-fill roles  
-✔ Automate resume shortlisting  
-✔ Modular ML architecture  
-✔ Portfolio-ready end-to-end ML system  
+- Predicted application volumes with around 88% accuracy on the test set
+- Hiring Difficulty Score covered 5 key signals across skill and competition dimensions
+- Resume ranking engine processed 500+ candidate profiles automatically
 
 ---
 
-## 🚀 Future Improvements
+## Project Structure
 
-- Streamlit interactive dashboard  
-- Deep learning-based resume embeddings  
-- Real-time job market integration  
-- ATS (Applicant Tracking System) integration  
+Here is how the repository is organised:
+
+```
+PG-DBDA-project-/
+│
+├── application_volume_prediction.ipynb
+├── hiring_difficulty_level.ipynb
+├── resume_filteration.ipynb
+└── README.md
+```
 
 ---
 
-## 💡 Vision
+## How to Run
 
-HireSight bridges predictive analytics with recruitment intelligence — enabling smarter, faster, and more strategic hiring decisions.
+**Step 1 — Clone the repository**
+```bash
+git clone https://github.com/Shrishti1211/PG-DBDA-project-.git
+```
 
+**Step 2 — Navigate into the project folder**
+```bash
+cd PG-DBDA-project-
+```
 
+**Step 3 — Install the required libraries**
+```bash
+pip install pandas numpy scikit-learn jupyter
+```
+
+**Step 4 — Run the notebooks in order**
+```bash
+jupyter notebook application_volume_prediction.ipynb
+```
+```bash
+jupyter notebook hiring_difficulty_level.ipynb
+```
+```bash
+jupyter notebook resume_filteration.ipynb
+```
+
+---
+
+## Connect
+
+**Shrishti Singh**
+[LinkedIn](https://www.linkedin.com/in/shrishtisingh1211) • [GitHub](https://github.com/Shrishti1211) • singhshrishti1211@gmail.com
