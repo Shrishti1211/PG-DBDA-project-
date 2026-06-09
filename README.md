@@ -1,12 +1,12 @@
 # HireSight – Hiring Demand, Difficulty & Resume Matching
 
-I built this project to solve a real problem in hiring — recruiters spend hours manually screening resumes and still struggle to predict how hard a role will be to fill. I wanted to see if data and machine learning could make that process smarter and faster.
+I built this project to solve a real problem in hiring. Recruiters spend hours manually screening resumes and still struggle to predict how hard a role will be to fill. I wanted to see if data and machine learning could make that process smarter and faster.
 
 ---
 
 ## Why I Built This
 
-Hiring teams deal with hundreds of applications per role but have very little visibility into which roles will attract strong candidates and which ones will be difficult to fill. I wanted to build a system that could forecast hiring difficulty before it becomes a problem, and also automate the first layer of resume screening.
+Hiring teams deal with hundreds of applications per role but have very little visibility into which roles will attract strong candidates and which ones will be difficult to fill. I wanted to build a system that could forecast hiring difficulty before it becomes a problem and also automate the first layer of resume screening.
 
 ---
 
@@ -22,6 +22,7 @@ Hiring teams deal with hundreds of applications per role but have very little vi
 
 - **Python (Pandas, NumPy)** for data cleaning and feature engineering
 - **Scikit-learn** for machine learning models
+- **Matplotlib and Seaborn** for data visualisation
 - **TF-IDF and Cosine Similarity** for resume matching
 - **Jupyter Notebook** for analysis and model development
 
@@ -45,7 +46,7 @@ This notebook takes a job description and a set of resumes, converts them into T
 ## Key Results
 
 - Predicted application volumes with around 88% accuracy on the test set
-- Hiring Difficulty Score covered 5 key signals across skill and competition dimensions
+- Hiring Difficulty Score built across 5 key signals covering skill and competition dimensions
 - Resume ranking engine processed 500+ candidate profiles automatically
 
 ---
@@ -55,11 +56,12 @@ This notebook takes a job description and a set of resumes, converts them into T
 Here is how the repository is organised:
 
 ```
-PG-DBDA-project-/
+HireSight-ML-Hiring-Analysis/
 │
 ├── application_volume_prediction.ipynb
 ├── hiring_difficulty_level.ipynb
 ├── resume_filteration.ipynb
+├── requirements.txt
 └── README.md
 ```
 
@@ -69,17 +71,17 @@ PG-DBDA-project-/
 
 **Step 1 — Clone the repository**
 ```bash
-git clone https://github.com/Shrishti1211/PG-DBDA-project-.git
+git clone https://github.com/Shrishti1211/HireSight-ML-Hiring-Analysis.git
 ```
 
 **Step 2 — Navigate into the project folder**
 ```bash
-cd PG-DBDA-project-
+cd HireSight-ML-Hiring-Analysis
 ```
 
 **Step 3 — Install the required libraries**
 ```bash
-pip install pandas numpy scikit-learn jupyter
+pip install -r requirements.txt
 ```
 
 **Step 4 — Run the notebooks in order**
